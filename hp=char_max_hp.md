@@ -1,2 +1,2 @@
-r=find(N | Char(_,N,_))
-hp=max(r)
+- r=find(N | Char(_,N,_))
+- hp=max(r)
